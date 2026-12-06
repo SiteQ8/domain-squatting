@@ -320,6 +320,17 @@
             box-shadow: var(--shadow-sm);
         }
 
+        .demo-note {
+            margin: 0 0 var(--space-16);
+            padding: var(--space-8) var(--space-12);
+            border-left: 3px solid var(--color-primary);
+            border-radius: var(--radius-base);
+            background: var(--color-secondary);
+            color: var(--color-text-secondary);
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
         .results-header {
             display: flex;
             justify-content: space-between;
@@ -541,6 +552,7 @@ twitter</textarea>
             <div class="results-header">
                 <h2>Detected Threats</h2>
             </div>
+            <p class="demo-note" role="note">Demo data: the results shown here are hardcoded samples that only show how the tool works, not a live feed from Certificate Transparency logs. The domains in them are sample values, not real detections.</p>
             <div class="results-list" id="resultsList">
                 <div class="empty-state">
                     <div class="empty-state-icon">🛡️</div>
