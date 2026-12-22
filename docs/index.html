@@ -312,7 +312,9 @@ signin.netflix.account-update.example</textarea>
     }
     for (const brand of brands) for (const label of labels) for (const part of new Set([label, ...label.split('-')])) {
       const d = distance(part, brand);
-      if (part.length > 3 && d > 0 && d <= set.slips) return { brand, how: 'A typing slip, ' + d + (d === 1 ? ' letter' : ' letters') + ' away', part, level: 'high', alike: likeness(part, brand) };
+      // in a part of three letters two changes leave nothing of the brand, so only one is taken for a slip
+      const most = part.length > 3 ? set.slips : part.length === 3 ? 1 : 0;
+      if (d > 0 && d <= most) return { brand, how: 'A typing slip, ' + d + (d === 1 ? ' letter' : ' letters') + ' away', part, level: 'high', alike: likeness(part, brand) };
     }
     for (const brand of brands) for (const label of labels) for (const part of new Set([label, ...label.split('-')])) {
       const l = likeness(part, brand);

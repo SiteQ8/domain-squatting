@@ -23,6 +23,8 @@ cd domain-squatting
 python3 -m http.server 8000 --directory docs
 ```
 
+`node tests/judge.test.js` asks the page's own code about names of every kind in the table below.
+
 ## The ways it knows
 
 A name is tried against each brand in this order, and the first way that fits is the one shown.
@@ -33,7 +35,7 @@ A name is tried against each brand in this order, and the first way that fits is
 | The brand as a subdomain | `paypal.account-update.example` | High |
 | The brand inside a longer name | `secure-paypal.example` | High |
 | A look-alike letter | `paypa1-secure.example` with the digit 1, or `xn--pypal-4ve.example`, which is `pаypal.example` with a Cyrillic letter | High |
-| A typing slip | `paypl-support.example`, up to the number of letters you allow, 2 at first | High |
+| A typing slip | `paypl-support.example`, up to the number of letters you allow, 2 at first, and only one in a part of three letters | High |
 | A close spelling | Further than a slip and still alike by the percentage you choose, 80 at first | High above 90%, medium below |
 
 - Names in their `xn--` form are turned back into letters before they are compared.
