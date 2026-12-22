@@ -15,6 +15,9 @@
 <style>
 @font-face { font-family: 'Alexandria'; font-weight: 400; font-display: swap; src: url('about/fonts/alexandria-latin-400.woff2') format('woff2'); }
 @font-face { font-family: 'Alexandria'; font-weight: 600; font-display: swap; src: url('about/fonts/alexandria-latin-600.woff2') format('woff2'); }
+@font-face { font-family: 'Alexandria'; font-weight: 400; font-display: swap; src: url('about/fonts/alexandria-arabic-400.woff2') format('woff2'); unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: 'Arabic in mono'; font-weight: 400; font-display: swap; src: url('about/fonts/alexandria-arabic-400.woff2') format('woff2'); unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: 'Arabic in mono'; font-weight: 600; font-display: swap; src: url('about/fonts/alexandria-arabic-600.woff2') format('woff2'); unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
 :root {
   --ground: #fbf6f1;
   --paper: #ffffff;
@@ -31,7 +34,7 @@
   --medium: #80590a;
   --check: #5b5f2a;
   --sans: 'Alexandria', system-ui, sans-serif;
-  --mono: ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+  --mono: 'Arabic in mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
@@ -59,13 +62,13 @@ a { color: var(--high); text-underline-offset: .28em; }
 .input { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) minmax(0, 1fr); gap: 24px 40px; padding-bottom: 32px; }
 .input h2 { margin-bottom: 4px; }
 .hint { color: var(--soft); font-size: .9375rem; }
-textarea { display: block; width: 100%; height: 264px; margin-top: 12px; padding: 12px 14px; border: 1px solid var(--edge); border-radius: 6px; background: var(--paper); font: 400 .9375rem/1.7 var(--mono); resize: vertical; }
+textarea { display: block; width: 100%; height: 264px; margin-top: 12px; padding: 12px 14px; border: 1px solid var(--edge); border-radius: 6px; background: var(--paper); font: 400 .9375rem/1.85 var(--mono); resize: vertical; }
 .field { display: grid; grid-template-columns: minmax(0, 1fr) 84px; align-items: center; gap: 4px 16px; padding: 14px 0; border-top: 1px solid var(--line); cursor: pointer; }
 .field:first-of-type { margin-top: 12px; }
 .field:last-of-type { border-bottom: 1px solid var(--line); }
 .field span { color: var(--soft); font-size: .9375rem; }
 .field b { display: block; color: var(--ink); font-weight: 400; font-size: 1rem; }
-.field input[type='number'] { width: 100%; height: 44px; padding: 0 10px; border: 1px solid var(--edge); border-radius: 6px; background: var(--paper); text-align: center; }
+.field input[type='number'] { width: 100%; min-height: 44px; padding: 0 10px; border: 1px solid var(--edge); border-radius: 6px; background: var(--paper); text-align: center; }
 .field input[type='checkbox'] { justify-self: center; width: 22px; height: 22px; accent-color: var(--brand); }
 
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding-block: 24px; border-top: 1px solid var(--line); }
@@ -155,7 +158,7 @@ twitter</textarea>
     </div>
     <div id="names">
       <h2><label for="nameList">Names to check</label></h2>
-      <p class="hint">These are made up samples. Put your own list in their place</p>
+      <p class="hint">These are made-up samples. Put your own list in their place</p>
       <textarea id="nameList" spellcheck="false">legitimate-business.example
 paypa1-secure.example
 amazn-delivery.example
@@ -405,7 +408,7 @@ signin.netflix.account-update.example</textarea>
   <div class="sq-card">
     <p class="sq-n"></p>
     <div aria-live="polite">
-      <div class="sq-step" data-at="#brands" hidden><h2><span data-l="ar" lang="ar" dir="rtl">العلامات التي تحميها</span><span data-l="en" lang="en" dir="ltr">The brands you protect</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اكتب اسم كل علامة في سطر، من غير نهاية النطاق مثل com.</span><span data-l="en" lang="en" dir="ltr">Write each brand on its own line, with no ending such as .com.</span></p></div>
+      <div class="sq-step" data-at="#brands" hidden><h2><span data-l="ar" lang="ar" dir="rtl">العلامات التي تحميها</span><span data-l="en" lang="en" dir="ltr">The brands you protect</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اكتب اسم كل علامة في سطر، دون النقطة وما بعدها.</span><span data-l="en" lang="en" dir="ltr">Write each brand on its own line, with no ending such as .com.</span></p></div>
       <div class="sq-step" data-at="#names" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الأسماء التي تريد فحصها</span><span data-l="en" lang="en" dir="ltr">The names to check</span></h2><p><span data-l="ar" lang="ar" dir="rtl">ضع قائمتك مكان العينة، ومن المفيد أن تأتي بها من سجل النطاقات أو من بوابة البريد.</span><span data-l="en" lang="en" dir="ltr">Put your own list in place of the sample, for example from your DNS log or your mail gateway.</span></p></div>
       <div class="sq-step" data-at="#limits" hidden><h2><span data-l="ar" lang="ar" dir="rtl">شدة الفحص</span><span data-l="en" lang="en" dir="ltr">How strict to be</span></h2><p><span data-l="ar" lang="ar" dir="rtl">حدد كم حرفا يجوز أن يختلف وما أقل نسبة تشابه تهمك.</span><span data-l="en" lang="en" dir="ltr">Set how many letters may differ and the least likeness that matters to you.</span></p></div>
       <div class="sq-step" data-at="#results" hidden><h2><span data-l="ar" lang="ar" dir="rtl">النتيجة</span><span data-l="en" lang="en" dir="ltr">The result</span></h2><p><span data-l="ar" lang="ar" dir="rtl">كل اسم يقلد علامة يظهر مع الجزء المقلد وطريقته، ويمكن حفظ الجدول في ملف.</span><span data-l="en" lang="en" dir="ltr">Each name that imitates a brand is shown with the part that does it and the way it does it. The table can be saved to a file.</span></p></div>
