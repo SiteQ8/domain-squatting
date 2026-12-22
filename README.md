@@ -59,7 +59,7 @@ The names on the page are made up, and the brands in them only serve as examples
 
 Phishing Detector is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When a way of imitating a name turns up that the page does not know, it is added here, and its name and example go into the table of the chapter. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When a way of imitating a name turns up that the page does not know, it is added with its name and an example, and the book then explains it. It adds:
 
 - Five ways to imitate a domain name, with an example of each (chapter 2, Threat Actors and Landmark Incidents)
 - Letters that look the same in two alphabets, and what they turn into on a certificate (chapter 7, Cryptography and Trust Infrastructure)
@@ -81,7 +81,7 @@ The [About page](https://siteq8.github.io/domain-squatting/about/) shows where e
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-حين تظهر طريقة تقليد لا تعرفها الصفحة تضاف إليها ويضاف اسمها ومثالها إلى جدول الطرق في الفصل.
+إذا ظهرت طريقة تقليد لا تعرفها الصفحة أضيفت إليها باسمها ومثالها، ثم جاء شرحها في الكتاب.
 
 - خمس طرق لتقليد أسماء النطاقات مع مثال على كل طريقة (الفصل 2، التهديدات والمهاجمون)
 - الحروف المتشابهة بين الأبجديات، وما تبدو عليه في الشهادة (الفصل 5، التشفير)
