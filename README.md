@@ -1,19 +1,14 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
-    <img src="docs/about/logo.svg" height="84" alt="Phishing Detector">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="docs/about/mark.svg" width="36" height="36" alt="" align="center"> Phishing Detector
 
-# Phishing Detector
+<!-- film -->
+![Ten seconds of the page: nine names, seven of them carrying the brand](docs/about/flow.gif)
+
+Paste a list of domains and see which ones imitate your name, and by what trick.
+
+**[Open it](https://siteq8.github.io/domain-squatting/)** | [How it works](https://siteq8.github.io/domain-squatting/about/) | [بالعربية](#بالعربية)
+<!-- /film -->
 
 Phishing Detector is a page that takes a list of domain names and the brands you protect, and marks the names that imitate them. For each one it shows the part that does it, the way it does it and how alike the two are.
-
-**[Open the page](https://siteq8.github.io/domain-squatting/)**
-
-![The page with its sample list](docs/about/shot-en.webp)
 
 It runs in the browser and sends nothing anywhere, so a list from your own DNS log or mail gateway stays with you. To run your own copy:
 
@@ -53,41 +48,31 @@ A name is tried against each brand in this order, and the first way that fits is
 The names on the page are made up, and the brands in them only serve as examples.
 
 <!-- about -->
-## The author and the book
+## In my textbook
 
-<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="280" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-Phishing Detector is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+Chapter 2 of my textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/), explains these tricks one by one. When a new one turns up, I add it here with an example and explain it there.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When a way of imitating a name turns up that the page does not know, it is added with its name and an example, and the book then explains it. It adds:
-
-- Five ways to imitate a domain name, with an example of each (chapter 2, Threat Actors and Landmark Incidents)
-- Letters that look the same in two alphabets, and what they turn into on a certificate (chapter 7, Cryptography and Trust Infrastructure)
-- How to sift a long list of domains before it reaches an analyst (chapter 19, Security Operations, Threat Intelligence and Incident Response)
-
-The [About page](https://siteq8.github.io/domain-squatting/about/) shows where each of these lands in the book.
+Phishing Detector is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <br clear="both">
 
 <div dir="rtl">
 
-## عن الأداة والكتاب
+## بالعربية
 
-<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+<!-- film-ar -->
+الصق قائمة نطاقات، وتعرف أيها يقلد اسمك وبأي حيلة.
 
-صفحة تلصق فيها قائمة بأسماء النطاقات وتكتب العلامات التي تحميها، فتبين لك الأسماء التي تقلدها وطريقة كل منها.
+**[افتحها](https://siteq8.github.io/domain-squatting/)** | [شرحها](https://siteq8.github.io/domain-squatting/about/ar/)
+<!-- /film-ar -->
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="280" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+فصل التهديدات في كتابي [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/) يشرح هذه الحيل واحدة واحدة، وإذا ظهرت حيلة جديدة أضفتها هنا بمثالها ثم شرحتها هناك.
 
-إذا ظهرت طريقة تقليد لا تعرفها الصفحة أضيفت إليها باسمها ومثالها، ثم جاء شرحها في الكتاب.
-
-- خمس طرق لتقليد أسماء النطاقات مع مثال على كل طريقة (الفصل 2، التهديدات والمهاجمون)
-- الحروف المتشابهة بين الأبجديات، وما تبدو عليه في الشهادة (الفصل 5، التشفير)
-- تصفية قائمة طويلة من النطاقات قبل أن تصل إلى المحلل (الفصل 14، مراقبة الأمن والعمليات الأمنية)
-
-في [صفحة عن الأداة](https://siteq8.github.io/domain-squatting/about/ar/) موضع كل إضافة من فصول الكتاب.
+&rlm;Phishing Detector من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 <br clear="both">
 
